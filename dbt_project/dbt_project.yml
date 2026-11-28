@@ -1,0 +1,25 @@
+name: 'diagnostic_lab_dbt'
+
+version: '1.0'
+
+config-version: 2
+
+profile: 'diagnostic_lab_dbt'
+
+model-paths: ["models"]
+
+snapshot-paths: ["snapshots"]
+
+target-path: "target"
+
+clean-targets:
+  - "target"
+
+models:
+  diagnostic_lab_dbt:
+
+    staging:
+      +materialized: view
+
+    marts:
+      +materialized: table
