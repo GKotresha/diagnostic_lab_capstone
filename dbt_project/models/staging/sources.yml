@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: silver
+
+    database: diagnostic_lab
+
+    schema: silver
+
+    tables:
+      - name: lab_tests_silver
