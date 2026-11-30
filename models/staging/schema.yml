@@ -1,0 +1,81 @@
+version: 2
+
+models:
+
+  - name: stg_lab_tests
+
+    description: "Staging model for Diagnostic Lab Test Processing project."
+
+    columns:
+
+      - name: test_id
+        description: "Unique identifier for each laboratory test."
+        tests:
+          - unique
+          - not_null
+
+      - name: patient_id
+        description: "Unique identifier for patient."
+        tests:
+          - not_null
+
+      - name: doctor_id
+        description: "Unique identifier for doctor."
+        tests:
+          - not_null
+
+      - name: lab_id
+        description: "Unique identifier for laboratory."
+        tests:
+          - not_null
+
+      - name: patient_name
+        description: "Patient full name."
+
+      - name: patient_gender
+        description: "Patient gender."
+
+      - name: patient_age
+        description: "Patient age."
+
+      - name: patient_city
+        description: "Patient city."
+
+      - name: patient_state
+        description: "Patient state."
+
+      - name: doctor_name
+        description: "Doctor name."
+
+      - name: doctor_specialization
+        description: "Doctor specialization."
+
+      - name: lab_name
+        description: "Laboratory name."
+
+      - name: lab_city
+        description: "Laboratory city."
+
+      - name: test_name
+        description: "Diagnostic test name."
+
+      - name: test_category
+        description: "Diagnostic test category."
+
+      - name: test_charge
+        description: "Charge for test."
+
+      - name: discount
+        description: "Discount applied."
+
+      - name: insurance_covered_amount
+        description: "Amount paid by insurance."
+
+      - name: payment_mode
+        description: "Payment method."
+
+      - name: booking_channel
+        description: "Booking source channel."
+
+      - name: test_status
+        description: "Current test status."
