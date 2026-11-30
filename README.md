@@ -16,7 +16,6 @@ SCD Type 2 Tracking
 Dashboard Reporting
 
 
-
 2. Architecture
 Plain Text
 Source Files
@@ -50,8 +49,6 @@ dbt_dev
 
 
 
-
-
 3. Data Flow
 Plain Text
 CSV Files
@@ -71,10 +68,6 @@ CSV Files
 dbt Snapshot
 ↓
 Dashboard Reporting
-
-
-
-
 
 
 4. Validation Rules
@@ -101,8 +94,6 @@ diagnostic_lab.rejected.lab_tests_rejected
 
 
 
-
-
 5. Incremental Load Logic
 
 Business Key:
@@ -122,12 +113,6 @@ Refresh KPI Tables
 Update Audit Tables
 
 
-
-
-
-
-
-
 6. Delta Merge
 
 Implemented using Delta Lake MERGE.
@@ -145,12 +130,6 @@ USING source_table s
 ON t.test_id = s.test_id
 WHEN MATCHED THEN UPDATE SET *
 WHEN NOT MATCHED THEN INSERT *
-
-
-
-
-
-
 7. Reconciliation
 
 Audit Table:
@@ -167,9 +146,6 @@ Load Status
 
 Ensures complete data consistency.
 
-
-
-
 8. dbt Integration
 
 Implemented:
@@ -185,13 +161,6 @@ Model:
 
 Plain Text
 diagnostic_lab.dbt_dev.stg_lab_tests
-
-
-
-
-
-
-
 9. SCD2 Snapshot
 
 Snapshot Table:
@@ -218,10 +187,6 @@ Total Updated Records Tracked:
 
 Plain Text
 15 Records
-
-
-
-
 10. Dashboard Layer
 
 Dashboards Developed:
@@ -248,21 +213,6 @@ Geography Analysis
 Profitability Analysis
 Revenue Trends
 Dashboard 3
-
-Incremental Impact Dashboard
-
-Shows:
-
-Initial vs Final Comparison
-Revenue Growth
-Patient Growth
-Doctor Growth
-Lab Growth
-SCD2 Changes
-
-
-
-
 
 
 11. Business Outcomes
