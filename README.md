@@ -214,16 +214,7 @@ Profitability Analysis
 Revenue Trends
 Dashboard 3
 
-Incremental Impact Dashboard
 
-Shows:
-
-Initial vs Final Comparison
-Revenue Growth
-Patient Growth
-Doctor Growth
-Lab Growth
-SCD2 Changes
 11. Business Outcomes
 Automated Data Pipeline
 Improved Data Quality
